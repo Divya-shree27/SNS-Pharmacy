@@ -6,7 +6,7 @@ export const BPharmPage = () => {
     ${PageHeader(
         'B. Pharm (Bachelor of Pharmacy)',
         'Foundation of Pharmaceutical Science: A 4-year undergraduate program focusing on drug discovery, pharmaceutical formulation, and clinical pharmacy practices',
-        '/static/images/hero.png',
+        '/static/images/sns-pharm.png',
         'B. Pharm'
     )}
 
@@ -54,7 +54,7 @@ export const DPharmPage = () => {
     ${PageHeader(
         'D. Pharm (Diploma in Pharmacy)',
         'Professional Skill Building: A 2-year diploma program designed to produce skilled pharmacy technicians for hospitals and retail pharmacies',
-        '/static/images/hero.png',
+        '/static/images/sns-pharm-ach.jpeg',
         'D. Pharm'
     )}
 
@@ -86,7 +86,7 @@ export const MPharmPage = () => {
     ${PageHeader(
         'M. Pharm (Pharmaceutics)',
         'Advanced Research Excellence: A 2-year postgraduate program focusing on advanced drug delivery systems and pharmaceutical research',
-        '/static/images/hero.png',
+        '/static/images/sns-pharm.jpeg',
         'M. Pharm'
     )}
 
@@ -106,7 +106,7 @@ export const PharmDPage = () => {
     ${PageHeader(
         'Pharm. D (Doctor of Pharmacy)',
         'Clinical Mastery: A 6-year professional doctorate program focusing on clinical pharmacy, ward rounds, and patient-centered care',
-        '/static/images/hero.png',
+        '/static/images/sns-pharm-ach.jpeg',
         'Pharm. D'
     )}
     `;

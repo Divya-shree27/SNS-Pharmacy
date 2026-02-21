@@ -6,7 +6,7 @@ export const HomePage = () => {
     <section class="relative text-white py-24 lg:py-32 overflow-hidden">
         <!-- Background Image with Overlay -->
         <div class="absolute inset-0 z-0">
-            <img src="/static/images/hero.png" alt="SNS Pharmacy Campus" class="w-full h-full object-cover">
+            <img src="/static/images/home%20page%20pharm.jpg" alt="SNS Pharmacy Campus" class="w-full h-full object-cover">
             <div class="absolute inset-0 bg-gradient-to-r from-black/10 via-black/10 to-transparent"></div>
         </div>
         
@@ -127,33 +127,33 @@ export const HomePage = () => {
                 <!-- Card 1 -->
                 <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition duration-300 border border-gray-100 group">
                     <div class="w-16 h-16 bg-primary-100 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
-                        <i class="fas fa-microscope text-3xl text-primary-600"></i>
+                        <i class="fas fa-brain text-3xl text-primary-600"></i>
                     </div>
-                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Design Thinking in Pharmacy</h3>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Design Thinking Education</h3>
                     <p class="text-gray-600 leading-relaxed">
-                        The first pharmacy college with a <strong>Design Thinking-based curriculum</strong>. Students learn to empathize with patient needs and ideate innovative healthcare solutions.
+                        India's first pharmacy college with <strong>GenAI-Powered Design Thinking Framework</strong> (Patented). Built on Empathy, every student learns to solve problems creatively using AI-enhanced methodologies from an early age.
                     </p>
                 </div>
                 
                 <!-- Card 2 -->
                 <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition duration-300 border border-gray-100 group">
                     <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
-                        <i class="fas fa-clinic-medical text-3xl text-blue-600"></i>
+                        <i class="fas fa-users-gear text-3xl text-blue-600"></i>
                     </div>
-                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Clinical Training</h3>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">3P Culture Framework</h3>
                     <p class="text-gray-600 leading-relaxed">
-                        Extensive hands-on clinical training through collaborations with leading hospitals, ensuring students are ready for the healthcare industry.
+                        <strong>Purpose, Process, People</strong>—our holistic approach ensures every student develops academically, socially, emotionally, and ethically.
                     </p>
                 </div>
                 
                 <!-- Card 3 -->
                 <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition duration-300 border border-gray-100 group">
                     <div class="w-16 h-16 bg-green-100 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
-                        <i class="fas fa-flask text-3xl text-green-600"></i>
+                        <i class="fas fa-user-graduate text-3xl text-green-600"></i>
                     </div>
-                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Advanced Research Labs</h3>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">10:1 Personalized Care</h3>
                     <p class="text-gray-600 leading-relaxed">
-                        Modern laboratories equipped with advanced pharmaceutical equipment for drug formulation, analysis, and breakthrough research.
+                        Ultra-low student-teacher ratio ensures every student receives individual attention. <strong>60% of our faculty</strong> have 10+ years of experience.
                     </p>
                 </div>
                 
@@ -164,18 +164,18 @@ export const HomePage = () => {
                     </div>
                     <h3 class="text-2xl font-bold text-gray-900 mb-4">SNS Innovation Hub</h3>
                     <p class="text-gray-600 leading-relaxed">
-                        Access to SNS iHub—India's Y-Combinator equivalent. Students work with AI, IoT, Robotics, AR/VR labs preparing them for future careers.
+                        Access to <strong>SNS iHub</strong>—India's Y-Combinator equivalent. Students work with AI, IoT, Robotics, AR/VR labs preparing them for future careers.
                     </p>
                 </div>
                 
                 <!-- Card 5 -->
                 <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition duration-300 border border-gray-100 group">
                     <div class="w-16 h-16 bg-pink-100 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
-                        <i class="fas fa-building text-3xl text-pink-600"></i>
+                        <i class="fas fa-building-columns text-3xl text-pink-600"></i>
                     </div>
                     <h3 class="text-2xl font-bold text-gray-900 mb-4">World-Class SPINE Center</h3>
                     <p class="text-gray-600 leading-relaxed">
-                        5-level activity center with swimming pool, indoor cricket, gym, music studio, dance studio, theater, and more—everything under one roof.
+                        5-level activity center with <strong>swimming pool, indoor cricket, gym, music studio, dance studio, theater</strong>, and more—everything under one roof.
                     </p>
                 </div>
                 
@@ -210,7 +210,7 @@ export const HomePage = () => {
                 <a href="/academics/b-pharm" class="group rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-500">
                     <div class="h-56 overflow-hidden relative">
                         <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition z-10"></div>
-                        <img src="/static/images/hero.png" alt="B. Pharm" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
+                        <img src="/static/images/sns-pharm.png" alt="B. Pharm" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
                     </div>
                     <div class="p-6 bg-white relative z-20">
                         <h3 class="text-2xl font-bold text-gray-900 mb-1">B. Pharm</h3>
@@ -228,7 +228,7 @@ export const HomePage = () => {
                 <a href="/academics/d-pharm" class="group rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-500">
                     <div class="h-56 overflow-hidden relative">
                         <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition z-10"></div>
-                        <img src="/static/images/hero.png" alt="D. Pharm" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
+                        <img src="/static/images/sns-pharm-ach.jpeg" alt="D. Pharm" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
                     </div>
                     <div class="p-6 bg-white relative z-20">
                         <h3 class="text-2xl font-bold text-gray-900 mb-1">D. Pharm</h3>
@@ -246,7 +246,7 @@ export const HomePage = () => {
                 <a href="/academics/m-pharm" class="group rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-500">
                     <div class="h-56 overflow-hidden relative">
                         <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition z-10"></div>
-                        <img src="/static/images/hero.png" alt="M. Pharm" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
+                        <img src="/static/images/sns-pharm.jpeg" alt="M. Pharm" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
                     </div>
                     <div class="p-6 bg-white relative z-20">
                         <h3 class="text-2xl font-bold text-gray-900 mb-1">M. Pharm</h3>
@@ -264,7 +264,7 @@ export const HomePage = () => {
                 <a href="/academics/pharm-d" class="group rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-500">
                     <div class="h-56 overflow-hidden relative">
                         <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition z-10"></div>
-                        <img src="/static/images/hero.png" alt="Pharm. D" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
+                        <img src="/static/images/sns-pharm-ach.jpeg" alt="Pharm. D" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
                     </div>
                     <div class="p-6 bg-white relative z-20">
                         <h3 class="text-2xl font-bold text-gray-900 mb-1">Pharm. D</h3>
